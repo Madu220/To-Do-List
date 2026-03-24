@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #f5f3ff, #ede9fe);
+    color: #3f3f46;
+    padding: 30px;
+}
+
+/* TÍTULO */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #6d28d9;
+}
+
+/* KANBAN */
+.kanban {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* COLUNA */
+.coluna {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 18px;
+    width: 280px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    border-top: 5px solid #a78bfa;
+}
+
+/* INPUT COM BOTÃO */
+.input-wrapper {
+    position: relative;
+    margin-bottom: 12px;
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 10px 40px 10px 10px;
+    border-radius: 12px;
+    border: 1px solid #ddd6fe;
+    outline: none;
+}
+
+.input-wrapper input:focus {
+    border-color: #a78bfa;
+    box-shadow: 0 0 0 2px #ede9fe;
+}
+
+.input-wrapper button {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #a78bfa;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+}
+
+.input-wrapper button:hover {
+    background: #8b5cf6;
+}
+
+/* LISTA */
+.lista {
+    min-height: 200px;
+}
+
+/* CARD */
+.card {
+    background: #faf5ff;
+    border-radius: 12px;
+    padding: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: grab;
+    border-left: 4px solid #a78bfa;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+/* BOTÃO REMOVER */
+.card button {
+    background: transparent;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* DRAG */
+.dragging {
+    opacity: 0.5;
+    transform: scale(1.05);
+}
+
+/* LIMPAR */
+.limpar {
+    display: block;
+    margin: 30px auto;
+    background: #8b5cf6;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+}
+
+.limpar:hover {
+    background: #7c3aed;
+}

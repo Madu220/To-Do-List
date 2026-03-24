@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Meu Kanban</h1>
+
+    <div class="kanban">
+
+        <div class="coluna">
+            <h2>A Fazer</h2>
+            <div class="input-wrapper">
+                <input type="text" id="input-todo" placeholder="Nova tarefa">
+                <button onclick="addColunaBtn('todo')">+</button>
+            </div>
+            <div class="lista" id="todo"></div>
+        </div>
+
+        <div class="coluna">
+            <h2>Em Progresso</h2>
+            <div class="input-wrapper">
+                <input type="text" id="input-doing" placeholder="Nova tarefa">
+                <button onclick="addColunaBtn('doing')">+</button>
+            </div>
+            <div class="lista" id="doing"></div>
+        </div>
+
+        <div class="coluna">
+            <h2>Concluído</h2>
+            <div class="input-wrapper">
+                <input type="text" id="input-done" placeholder="Nova tarefa">
+                <button onclick="addColunaBtn('done')">+</button>
+            </div>
+            <div class="lista" id="done"></div>
+        </div>
+
+    </div>
+
+    <button class="limpar" onclick="limparTudo()">Limpar Tudo</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
